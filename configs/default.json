@@ -1,0 +1,17 @@
+{
+  "seed": 0,
+  "n_joints": 17,
+  "dim": 128,
+  "graph_layers": 3,
+  "diffusion_steps": 1000,
+  "eval_ddim_steps": 25,
+  "prediction_type": "x0",
+  "batch_size": 128,
+  "lr": 0.001,
+  "steps": 1200,
+  "train_samples": 8000,
+  "val_samples": 1000,
+  "noise_std": 0.01,
+  "occlusion_prob": 0.1,
+  "torso_mm": 400.0
+}
